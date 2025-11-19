@@ -1,0 +1,62 @@
+body{
+    min-height: 200vh;
+    padding: 20px;
+}
+.container{
+    background-color: white;
+    border: 2px solid black;
+    position: relative;
+    width: 1000px;
+    height: 600px;
+}
+/* Background Color */
+.element-a{
+    background-color: rgb(194, 187, 214);
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 10px;
+    position: static;
+    width: 300px;
+
+}
+.element-b{
+    background-color: rgb(185, 230, 214);
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 10px;
+    position: relative;
+    right: 20px;
+    left: 20px;
+    width: 300px;
+}
+.element-c{
+    background-color: rgb(255, 205, 173);
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 10px;
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 300px;
+}
+.element-d{
+    background-color: rgb(255, 176, 168);
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 10px;
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    z-index: 1000;
+    width: 300px; 
+}
+.element-e{
+    background-color: rgb(255, 205, 172);
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 10px;
+    position: sticky;
+    top: 0;
+    z-index: 500;
+    width: 300px;
+}
